@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": {
+"scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "npm rebuild @tailwindcss/oxide && vite build",
     "typecheck": "tsc --noEmit",
     "preview": "vite preview"
   },
